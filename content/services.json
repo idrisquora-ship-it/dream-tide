@@ -1,0 +1,25 @@
+{
+  "services": [
+    {
+      "title": "Full-Stack Development",
+      "description": "End-to-end web applications with modern React, Next.js, and robust backend APIs.",
+      "deliverables": ["Web apps", "APIs", "Databases", "Deployment"]
+    },
+    {
+      "title": "AI Integration",
+      "description": "Voice interfaces, intelligent assistants, and AI-powered product features.",
+      "deliverables": ["Chatbots", "TTS/STT", "RAG systems", "Automation"]
+    },
+    {
+      "title": "Immersive UI / WebGL",
+      "description": "Three.js experiences, particle systems, and cinematic scroll narratives.",
+      "deliverables": ["3D scenes", "Shaders", "Animations", "Performance optimization"]
+    },
+    {
+      "title": "Technical Consulting",
+      "description": "Architecture reviews, performance optimization, and creative engineering guidance.",
+      "deliverables": ["Code audits", "Architecture", "Mentoring", "Strategy"]
+    }
+  ],
+  "workflow": ["Discovery", "Planning", "Development", "Testing", "Deployment"]
+}

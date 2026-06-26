@@ -1,0 +1,20 @@
+{
+  "categories": [
+    {
+      "name": "Frontend",
+      "skills": ["React", "Next.js", "TypeScript", "TailwindCSS", "Framer Motion", "GSAP"]
+    },
+    {
+      "name": "Backend",
+      "skills": ["Node.js", "Express", "MongoDB", "PostgreSQL", "REST APIs", "GraphQL"]
+    },
+    {
+      "name": "3D & Creative",
+      "skills": ["Three.js", "React Three Fiber", "WebGL", "GLSL Shaders", "Blender"]
+    },
+    {
+      "name": "AI",
+      "skills": ["OpenAI API", "ElevenLabs", "Web Speech API", "RAG", "Voice UI"]
+    }
+  ]
+}

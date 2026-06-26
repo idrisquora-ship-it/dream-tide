@@ -1,0 +1,150 @@
+@import "tailwindcss";
+@import "lenis/dist/lenis.css";
+
+/* ─── Dreamtide Design Tokens ─── */
+:root {
+  --color-void: #030308;
+  --color-void-elevated: #0a0a12;
+  --color-blue: #3b82f6;
+  --color-purple: #8b5cf6;
+  --color-cyan: #22d3ee;
+  --color-glass: rgba(255, 255, 255, 0.04);
+  --color-glass-border: rgba(255, 255, 255, 0.08);
+  --color-text-primary: #f0f0f5;
+  --color-text-muted: #8888a0;
+  --color-glow-blue: rgba(59, 130, 246, 0.4);
+  --color-glow-cyan: rgba(34, 211, 238, 0.3);
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out-smooth: cubic-bezier(0.45, 0, 0.55, 1);
+  --duration-fast: 200ms;
+  --duration-normal: 400ms;
+  --duration-slow: 800ms;
+  --duration-cinematic: 1200ms;
+
+  --section-padding: 120px;
+  --content-max-width: 1280px;
+}
+
+@theme inline {
+  --color-void: var(--color-void);
+  --color-void-elevated: var(--color-void-elevated);
+  --color-blue: var(--color-blue);
+  --color-purple: var(--color-purple);
+  --color-cyan: var(--color-cyan);
+  --color-glass: var(--color-glass);
+  --color-glass-border: var(--color-glass-border);
+  --color-text-primary: var(--color-text-primary);
+  --color-text-muted: var(--color-text-muted);
+  --color-glow-blue: var(--color-glow-blue);
+  --color-glow-cyan: var(--color-glow-cyan);
+
+  --font-display: var(--font-syne);
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-jetbrains-mono);
+
+  --radius-card-lg: 16px;
+  --radius-card-md: 12px;
+  --radius-card-sm: 8px;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --section-padding: 80px;
+  }
+}
+
+/* ─── Base ─── */
+html {
+  scroll-behavior: auto;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+body {
+  background-color: var(--color-void);
+  color: var(--color-text-primary);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* ─── Glassmorphism ─── */
+.glass {
+  background: var(--color-glass);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid var(--color-glass-border);
+  box-shadow:
+    0 0 40px rgba(59, 130, 246, 0.06),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+/* ─── Gradients ─── */
+.gradient-nebula {
+  background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 50%, #22d3ee 100%);
+}
+
+.gradient-depth {
+  background: radial-gradient(
+    ellipse at 50% 0%,
+    rgba(59, 130, 246, 0.15) 0%,
+    transparent 70%
+  );
+}
+
+/* ─── Typography utilities ─── */
+.text-display {
+  font-family: var(--font-syne), system-ui, sans-serif;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+/* ─── Reduced motion ─── */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.4;
+  }
+  50% {
+    transform: translateY(-8px);
+    opacity: 0.9;
+  }
+}
+
+/* ─── Focus ring ─── */
+:focus-visible {
+  outline: 2px solid var(--color-cyan);
+  outline-offset: 2px;
+}

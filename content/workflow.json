@@ -1,0 +1,24 @@
+{
+  "steps": [
+    {
+      "name": "Discovery",
+      "description": "Understanding goals, audience, and technical requirements through collaborative sessions."
+    },
+    {
+      "name": "Planning",
+      "description": "Architecture design, technology selection, and milestone mapping."
+    },
+    {
+      "name": "Development",
+      "description": "Iterative building with regular demos and transparent progress updates."
+    },
+    {
+      "name": "Testing",
+      "description": "Quality assurance, performance profiling, and cross-browser validation."
+    },
+    {
+      "name": "Deployment",
+      "description": "Production launch, monitoring setup, and ongoing support handoff."
+    }
+  ]
+}

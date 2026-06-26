@@ -1,0 +1,44 @@
+{
+  "projects": [
+    {
+      "id": "dreamtide",
+      "title": "Dreamtide Portfolio",
+      "category": "Web",
+      "featured": true,
+      "description": "An immersive AI-powered portfolio with particle-composed face guide, WebGL backgrounds, and cinematic scroll.",
+      "stack": ["Next.js", "Three.js", "ElevenLabs", "GSAP"],
+      "liveUrl": "",
+      "githubUrl": "https://github.com/idrisquora-ship-it/dream-tide"
+    },
+    {
+      "id": "neural-dash",
+      "title": "Neural Dashboard",
+      "category": "AI",
+      "featured": true,
+      "description": "Real-time analytics dashboard with predictive insights and voice-controlled navigation.",
+      "stack": ["React", "Node.js", "MongoDB", "OpenAI"],
+      "liveUrl": "",
+      "githubUrl": ""
+    },
+    {
+      "id": "cipher-commerce",
+      "title": "Cipher Commerce",
+      "category": "Web",
+      "featured": false,
+      "description": "Cyberpunk e-commerce platform with cinematic product reveals and 3D previews.",
+      "stack": ["Next.js", "TypeScript", "Stripe", "GSAP"],
+      "liveUrl": "",
+      "githubUrl": ""
+    },
+    {
+      "id": "orbit-mobile",
+      "title": "Orbit Mobile",
+      "category": "Mobile",
+      "featured": false,
+      "description": "Cross-platform mobile app with fluid gestures and intelligent notifications.",
+      "stack": ["React Native", "TypeScript", "Firebase"],
+      "liveUrl": "",
+      "githubUrl": ""
+    }
+  ]
+}

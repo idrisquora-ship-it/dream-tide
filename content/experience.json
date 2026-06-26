@@ -1,0 +1,21 @@
+{
+  "experience": [
+    {
+      "role": "Full Stack Developer",
+      "company": "Freelance / Independent",
+      "period": "2022 — Present",
+      "description": "Building immersive web applications, AI integrations, and cinematic digital experiences for clients worldwide."
+    },
+    {
+      "role": "Frontend Developer",
+      "company": "Various Projects",
+      "period": "2020 — 2022",
+      "description": "Developed React and Next.js applications with focus on performance, animation, and user experience."
+    }
+  ],
+  "stats": {
+    "yearsExperience": 5,
+    "projectsShipped": 30,
+    "technologies": 15
+  }
+}
